@@ -481,3 +481,13 @@ header {
         font-size: 28px;
     }
 }
+.references-list {
+    padding-left: 0;
+    list-style: none;
+}
+
+.references-list li {
+    padding-left: 2em;
+    text-indent: -2em;
+    margin-bottom: 18px;
+}
