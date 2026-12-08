@@ -481,13 +481,16 @@ header {
         font-size: 28px;
     }
 }
+
+/* APA reference formatting - hanging indents */
+
 .references-list {
-    padding-left: 0;
-    list-style: none;
+    padding-left: 2em;
 }
 
-.references-list li {
+.references-list p {
     padding-left: 2em;
     text-indent: -2em;
     margin-bottom: 18px;
+    line-height: 1.7;
 }
